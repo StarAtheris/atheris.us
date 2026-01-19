@@ -1,0 +1,6 @@
+[workspace]
+members = [
+  "flac_core",
+  "flutter_app/rust",
+]
+resolver = "2"
